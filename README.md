@@ -13,7 +13,7 @@ I enjoy working on backend development, web applications, databases, and softwar
 - 🎓 Software Engineering student.
 - 💻 Interested in software development and system design.
 - 🌱 Currently learning and improving my skills in Java, Spring Boot, TypeScript, and Angular.
-- 🛠️ Experience building academic, personal, and web development projects.
+- 🛠️ Experience building academic, personal, web, and Android projects.
 - 🎨 I also enjoy creating interactive and visually appealing web experiences.
 - 🎯 Focused on writing clean, maintainable, and scalable code.
 
@@ -24,7 +24,7 @@ I enjoy working on backend development, web applications, databases, and softwar
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,php,js,ts,python,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,php,js,ts,python,html,css" />
 </p>
 
 ### Frameworks & Libraries
@@ -42,12 +42,28 @@ I enjoy working on backend development, web applications, databases, and softwar
 ### Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio,postman" />
 </p>
 
 ---
 
 ## 💻 Featured Projects
+
+### 🎵 Music Wallpaper — Android Live Wallpaper
+
+A native Android app that turns your wallpaper into a now-playing screen, showing the album art and song details while music is playing.
+
+**Highlights:**
+- Custom static image when no music is playing.
+- Album art, song title, artist and album on the home and/or lock screen.
+- Built-in editor to move and resize the artwork and text.
+- Event-driven updates designed to save battery.
+
+**Technologies:** Kotlin, Android Studio, WallpaperService, NotificationListenerService, MediaSession.
+
+💻 [Source Code](https://github.com/marsitos/MusicWallpaper) · 📦 [Download APK](https://github.com/marsitos/MusicWallpaper/releases/latest)
+
+---
 
 ### 🚍 Metrovía Guayaquil — Route Management System
 
